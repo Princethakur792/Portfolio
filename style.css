@@ -43,12 +43,17 @@ body {
 }
 
 .brand {
-    font: 500 25px 'DM Mono';
-    color: var(--ink);
+    display: flex;
+    align-items: center;
     text-decoration: none
 }
 
-.brand span,
+.brand img {
+    width: 54px;
+    height: 54px;
+    object-fit: contain
+}
+
 em {
     color: var(--lime);
     font-style: normal
@@ -290,7 +295,8 @@ h2 {
 
 .project h3,
 .project small,
-.project b {
+.project b,
+.project-link {
     position: relative
 }
 
@@ -308,6 +314,19 @@ h2 {
 .project b {
     align-self: flex-end;
     font-size: 25px
+}
+
+.project-link {
+    align-self: flex-end;
+    color: var(--ink);
+    font: 500 11px 'DM Mono';
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 4px
+}
+
+.project-link:hover {
+    color: var(--lime)
 }
 
 .education-list {
@@ -364,6 +383,44 @@ h2 {
 
 .email span {
     margin-left: 15px
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    color: #10120f;
+    border: 1px solid #607526;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease, transform .2s ease
+}
+
+.social-links a:hover {
+    background: #10120f;
+    color: var(--lime);
+    transform: translateY(-3px)
+}
+
+.social-links svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+
+.social-links i {
+    font-size: 21px
 }
 
 .contact-bottom {

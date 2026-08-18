@@ -5,7 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio of Prince Kumar, an aspiring full stack developer." />
-  <title>Prince Kumar | B.Tech CSE Student &amp; Full Stack Developer</title>
+  <title>Prince Kumar - dev, Fronted Developer</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -209,6 +210,15 @@
         grid-column: 2;
       }
 
+      .education-list article.current h3 {
+        grid-column: 2;
+        min-width: 0;
+      }
+
+      .education-list article.current h3 small {
+        overflow-wrap: anywhere;
+      }
+
       .education-list article.current strong {
         grid-column: 2;
       }
@@ -225,7 +235,7 @@
 <body>
   <div class="noise"></div>
   <header class="nav">
-    <a class="brand" href="#home">PK<span>.</span></a>
+    <a class="brand" href="#home" aria-label="Prince Kumar — Home"><img src="navbar-logo.png" alt="Prince Kumar logo" /></a>
     <button class="menu-button" aria-label="Open navigation">Menu</button>
     <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a>
     </nav>
@@ -282,19 +292,27 @@
       <div class="project-grid">
         <article class="project project-one"><span>01</span>
           <div>
+            <p>HTML · CSS · JavaScript</p>
+            <h3>Spotify Clone</h3><small>A responsive Spotify-inspired music interface built to practise modern layouts,
+              styling and interactive web UI.</small>
+          </div><a class="project-link" href="https://princethakur792.github.io/spotify-clone/" target="_blank"
+            rel="noopener noreferrer" aria-label="Open Spotify Clone project">Explore Live Project ↗</a>
+        </article>
+        <article class="project project-two"><span>02</span>
+          <div>
             <p>HTML · CSS</p>
             <h3>Personal Landing Page</h3><small>A responsive one-page website focused on layout, typography and modern
               UI basics.</small>
           </div><b>↗</b>
         </article>
-        <article class="project project-two"><span>02</span>
+        <article class="project project-three"><span>03</span>
           <div>
             <p>JavaScript</p>
             <h3>Task Tracker</h3><small>A simple productivity app to practise DOM manipulation and interactive
               features.</small>
           </div><b>↗</b>
         </article>
-        <article class="project project-three"><span>03</span>
+        <article class="project project-one"><span>04</span>
           <div>
             <p>Python</p>
             <h3>Learning Utilities</h3><small>Small Python programs created to build problem-solving and programming
@@ -313,7 +331,7 @@
         </article>
         <article>
           <p>BSEB · 12TH</p>
-          <h3>HPS College</h3><strong>79.2%</strong>
+          <h3>H.P.S. College</h3><strong>79.2%</strong>
         </article>
         <article class="current">
           <div class="kcc-logo" aria-label="KCC Institute logo">KCC</div>
@@ -328,6 +346,14 @@
       <p class="eyebrow">05 / CONTACT</p>
       <h2>Let’s create<br />something <em>good.</em></h2>
       <a class="email" href="mailto:princethakur7739720@gmail.com">princethakur7739720@gmail.com <span>↗</span></a>
+      <div class="social-links" aria-label="Social profiles">
+        <a href="https://www.instagram.com/_prince_thakur_16/" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram profile" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" /></svg></a>
+        <a href="https://www.linkedin.com/in/prince-kumar-720622396/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn profile" title="LinkedIn"><i class="devicon-linkedin-plain" aria-hidden="true"></i></a>
+        <a href="https://github.com/Princethakur792" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"
+          title="GitHub"><i class="devicon-github-original" aria-hidden="true"></i></a>
+      </div>
       <div class="contact-bottom"><a href="tel:+917739720792">+91 7739720792</a>
         <p>© 2026 Prince Kumar</p><a href="#home">Back to top ↑</a>
       </div>
