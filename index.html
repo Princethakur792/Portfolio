@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Prince Kumar, an aspiring full stack developer." />
+  <title>Prince Kumar | B.Tech CSE Student &amp; Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .portrait-wrap { width: min(28vw, 330px); aspect-ratio: 1; border-radius: 50%; }
+    .portrait-wrap img { border-radius: 50%; object-position: center 16%; filter: grayscale(12%) contrast(1.04); box-shadow: 0 18px 50px rgba(0,0,0,.45); }
+    .portrait-ring { display: none; }
+    .photo-tag { display: none; }
+    .skill-grid span { position: relative; display: grid; place-items: center; min-height: 115px; cursor: default; transition: transform .25s ease, background .25s ease; }
+    .skill-grid span:hover { transform: translateY(-8px) rotate(-3deg); background: #1b211c; }
+    .skill-grid i { font-size: 42px; }
+    .skill-grid span::after { content: attr(data-name); position: absolute; bottom: 10px; font: 10px 'DM Mono'; color: var(--lime); opacity: 0; transform: translateY(5px); transition: .2s ease; }
+    .skill-grid span:hover::after { opacity: 1; transform: translateY(0); }
+    .education-list { display: block; }
+    .education-list article { display: grid; grid-template-columns: 125px 1fr auto; align-items: center; gap: 24px; }
+    .education-list h3, .education-list p { margin: 0; }
+    .education-list article + article { margin-top: 18px; }
+    .kcc-logo { width: 45px; height: 45px; display: grid; place-items: center; border-radius: 50%; background: #d8222a; color: white; font: 800 12px Manrope; letter-spacing: -.06em; box-shadow: inset 0 0 0 3px #fff; }
+    .education-list article.current { grid-template-columns: 45px 125px 1fr auto; background: #171c18; padding: 15px; border-top: 0; }
+    .hero { min-height: 620px; padding-top: 7vw; padding-bottom: 6vw; }
+    .section { padding-top: 82px; padding-bottom: 82px; }
+    .section h2 { margin-top: 8px; margin-bottom: 16px; }
+    .about > div > p { margin: 9px 0; }
+    .education-list article { min-height: 64px; }
+    .education-list article.current { grid-template-columns: 44px 115px 1fr; gap: 18px; border-left: 3px solid var(--lime); }
+    .education-list article.current strong { display: none; }
+    .education-list h3 small { display: block; color: var(--muted); font: 12px Manrope; margin-top: 3px; }
+    main { display: flex; flex-direction: column; }
+    .hero { order: 1; }
+    .about { order: 2; }
+    .skills { order: 3; }
+    .work { order: 4; }
+    .education { order: 5; display: grid; }
+    .contact { order: 6; }
+    .education-list article.current { background: transparent; padding: 0; border-left: 0; }
+    .education .section-number { margin: 0; transform: translateY(-16px); }
+    @media (max-width: 720px) { .education-list article { grid-template-columns: 1fr auto; gap: 8px; } .education-list article p { grid-column: 1 / -1; } .education-list article.current { grid-template-columns: 45px 1fr; } .education-list article.current p { grid-column: 2; } .education-list article.current strong { grid-column: 2; } }
+    @media (max-width: 720px) { .portrait-wrap { width: 68vw; } }
+  </style>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="#home">PK<span>.</span></a>
+    <button class="menu-button" aria-label="Open navigation">Menu</button>
+    <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">B.Tech CSE student · Available to learn &amp; build <i></i></p>
+        <h1>Hi, I’m <em>Prince.</em><br />I build for the web.</h1>
+        <p class="intro">B.Tech CSE student and aspiring full stack developer, focused on building clean, useful web experiences.</p>
+        <div class="hero-actions"><a class="button primary" href="#contact">Let’s connect <span>↗</span></a><a class="text-link" href="#work">See my work ↓</a></div>
+      </div>
+      <div class="portrait-wrap"><div class="portrait-ring"></div><img src="photo.jpg" alt="Prince Kumar" /><p class="photo-tag">PRINCE / 2026</p></div>
+      <div class="scroll-mark">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="section-number">01 / ABOUT</p>
+      <div><h2>Learning with <em>intention,</em><br />building with heart.</h2><p>I’m Prince Kumar, a B.Tech Computer Science &amp; Engineering student with a growing focus on full stack development. I enjoy solving problems through code and building practical projects that sharpen my skills.</p></div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <p class="section-number">02 / TOOLKIT</p>
+      <div><h2>What I’m<br /><em>working with.</em></h2><div class="skill-grid"><span data-name="HTML5"><i class="devicon-html5-plain colored"></i></span><span data-name="CSS3"><i class="devicon-css3-plain colored"></i></span><span data-name="JavaScript"><i class="devicon-javascript-plain colored"></i></span><span data-name="C"><i class="devicon-c-plain colored"></i></span><span data-name="C++"><i class="devicon-cplusplus-plain colored"></i></span><span data-name="Python"><i class="devicon-python-plain colored"></i></span><span data-name="Git"><i class="devicon-git-plain colored"></i></span><span data-name="GitHub"><i class="devicon-github-original"></i></span></div></div>
+    </section>
+
+    <section class="section work" id="work">
+      <p class="section-number">03 / PRACTICE WORK</p>
+      <div class="work-main"><h2>Small projects.<br /><em>Real learning.</em></h2><p class="work-note">These are the kinds of projects I’m building as I learn. My portfolio will grow alongside my skills.</p></div>
+      <div class="project-grid">
+        <article class="project project-one"><span>01</span><div><p>HTML · CSS</p><h3>Personal Landing Page</h3><small>A responsive one-page website focused on layout, typography and modern UI basics.</small></div><b>↗</b></article>
+        <article class="project project-two"><span>02</span><div><p>JavaScript</p><h3>Task Tracker</h3><small>A simple productivity app to practise DOM manipulation and interactive features.</small></div><b>↗</b></article>
+        <article class="project project-three"><span>03</span><div><p>Python</p><h3>Learning Utilities</h3><small>Small Python programs created to build problem-solving and programming fundamentals.</small></div><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="section education">
+      <p class="section-number">04 / EDUCATION</p>
+      <div class="education-list"><article><p>CBSE · 10TH</p><h3>Ascent Public School</h3><strong>78.8%</strong></article><article><p>BSEB · 12TH</p><h3>HPS College</h3><strong>79.2%</strong></article><article class="current"><div class="kcc-logo" aria-label="KCC Institute logo">KCC</div><p>2026 – 2030</p><h3>B.Tech CSE <small>KCC Institute of Technology &amp; Management · Greater Noida</small></h3><strong>STUDENT</strong></article></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">05 / CONTACT</p>
+      <h2>Let’s create<br />something <em>good.</em></h2>
+      <a class="email" href="mailto:princethakur7739720@gmail.com">princethakur7739720@gmail.com <span>↗</span></a>
+      <div class="contact-bottom"><a href="tel:+917739720792">+91 7739720792</a><p>© 2026 Prince Kumar</p><a href="#home">Back to top ↑</a></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
