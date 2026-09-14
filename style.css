@@ -526,17 +526,57 @@ h2 {
 @media(max-width:720px) {
     .nav {
         height: 66px;
-        padding: 0 7vw
+        padding: 0 7vw;
+        position: relative;
+        z-index: 150;
     }
 
     .nav nav {
-        display: none
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: min(280px, 78vw);
+        height: 100vh;
+        height: 100dvh;
+        background: var(--surface);
+        border-left: 1px solid var(--line);
+        flex-direction: column;
+        padding: 85px 28px 30px;
+        gap: 22px;
+        box-shadow: -10px 0 35px rgba(0, 0, 0, 0.45);
+        z-index: 100;
+        transform: translateX(100%);
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        display: flex !important;
+        pointer-events: none;
+        visibility: hidden;
     }
 
-    .nav-actions { gap: 13px; }
+    .nav nav.is-open {
+        transform: translateX(0);
+        pointer-events: auto;
+        visibility: visible;
+    }
+
+    .nav nav a {
+        font-size: 18px;
+        font-weight: 600;
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .nav-actions {
+        gap: 13px;
+        position: relative;
+        z-index: 110;
+    }
 
     .menu-button {
-        display: block
+        display: block;
+        cursor: pointer;
+        font-weight: 700;
+        min-width: 44px;
+        text-align: right;
     }
 
     .hero {

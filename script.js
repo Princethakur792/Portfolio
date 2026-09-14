@@ -1,9 +1,19 @@
 const button = document.querySelector('.menu-button');
 const nav = document.querySelector('.nav nav');
+
 button?.addEventListener('click', () => {
-  const open = nav.style.display === 'flex';
-  nav.style.display = open ? 'none' : 'flex';
-  button.textContent = open ? 'Menu' : 'Close';
+  const isOpen = nav.classList.toggle('is-open');
+  button.textContent = isOpen ? 'Close' : 'Menu';
+});
+
+// Close drawer when any nav link is clicked
+nav?.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (nav.classList.contains('is-open')) {
+      nav.classList.remove('is-open');
+      if (button) button.textContent = 'Menu';
+    }
+  });
 });
 
 const themeToggle = document.querySelector('.theme-toggle');
