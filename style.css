@@ -524,10 +524,16 @@ h2 {
 }
 
 @media(max-width:720px) {
+    body.menu-open {
+        overflow: hidden;
+    }
+
     .nav {
         height: 66px;
         padding: 0 7vw;
-        position: relative;
+        position: sticky;
+        top: 0;
+        background: var(--bg);
         z-index: 150;
     }
 
