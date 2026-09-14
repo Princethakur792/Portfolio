@@ -4,6 +4,7 @@ const nav = document.querySelector('.nav nav');
 button?.addEventListener('click', () => {
   const isOpen = nav.classList.toggle('is-open');
   document.body.classList.toggle('menu-open', isOpen);
+  document.documentElement.classList.toggle('menu-open', isOpen);
   button.textContent = isOpen ? 'Close' : 'Menu';
 });
 
@@ -13,6 +14,7 @@ nav?.querySelectorAll('a').forEach(link => {
     if (nav.classList.contains('is-open')) {
       nav.classList.remove('is-open');
       document.body.classList.remove('menu-open');
+      document.documentElement.classList.remove('menu-open');
       if (button) button.textContent = 'Menu';
     }
   });
